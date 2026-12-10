@@ -3,7 +3,7 @@
 CSEN1095 Data Engineering · W26
 
 - **Name:** Lama
-- **ID:** _your ID_
+- **ID:** 58-2085
 
 `task4.ipynb` builds a small data synthesis model from the real bookings in `bookings.csv`. Bookings per day are a Poisson draw with mean `LAMBDA`. Each booking then gets a club (from the real club shares), a total (from that club's real totals) and a status (from the real cancel rate). Every draw comes from `np.random.default_rng(seed)` with `SEED = 42`.
 
